@@ -1,6 +1,6 @@
 # 👋 Hi, I'm Alan
 
-I'm a **Senior .NET & Cloud Engineer**, passionate about designing and building scalable, modern and purposeful software solutions.  
+I'm a **Software Engineer** with 10+ years of experience designing, building, and modernizing enterprise systems for **banking and insurance** with **C#, .NET, AWS, and Azure**. I combine hands-on backend and full-stack development with a solution architecture background.
 
 🎓 **B.Sc. in Computer Engineering**  
 🎓 **Postgraduate in Solution Architecture**  
@@ -10,6 +10,14 @@ I'm a **Senior .NET & Cloud Engineer**, passionate about designing and building 
 
 I enjoy studying, reading, programming, and—of course—a lot of coffee ☕  
 I'm committed to continuous improvement, strong engineering practices, and writing simple, maintainable, and resilient systems.
+
+---
+
+## 📌 Featured Projects
+
+- **[desafio-arquitetura](https://github.com/AlanSiqma/desafio-arquitetura)**: microservices for financial entries and daily cash flow consolidation. C#, .NET 9, RabbitMQ, PostgreSQL, MongoDB, Keycloak, OpenTelemetry, Docker, and automated tests.
+- **[desafio-arquitetura-software](https://github.com/AlanSiqma/desafio-arquitetura-software)**: financial transactions processing with separate write and query APIs, idempotency, and PostgreSQL read replication. C#, .NET, Entity Framework Core, Dapper, and Docker.
+- **[desafio-arquitetura-corporativa](https://github.com/AlanSiqma/desafio-arquitetura-corporativa)**: enterprise architecture case study for a bank, using TOGAF, Domain-Driven Design (DDD), and ADRs.
 
 ---
 
